@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘 뭐? 룰렛</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>오늘 뭐?</h1>
+        <div id="input-area">
+            <input type="text" class="option-input" placeholder="옵션 1" value="게임 하기">
+            <input type="text" class="option-input" placeholder="옵션 2" value="영화 보기">
+            <input type="text" class="option-input" placeholder="옵션 3" value="산책 가기">
+            <input type="text" class="option-input" placeholder="옵션 4" value="코딩 공부">
+            <input type="text" class="option-input" placeholder="옵션 5" value="맛집 탐방">
+        </div>
+        <div class="roulette-container">
+            <canvas id="roulette-canvas" width="350" height="350"></canvas>
+            <div class="pointer"></div>
+        </div>
+        <button id="spin-button">SPIN!</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
